@@ -3,6 +3,7 @@
   "skills": [
     "./skills/productivity/concur-expense",
     "./skills/productivity/moodle",
-    "./skills/productivity/overleaf"
+    "./skills/productivity/overleaf",
+    "./skills/productivity/sgfleet-reimburse"
   ]
 }
