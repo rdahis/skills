@@ -1,0 +1,16 @@
+# Personal values for sgfleet-reimburse. Replace every <placeholder>, or run the
+# skill and it will ask for them on first use.
+
+portal_url: "https://mysg.sgfleet.com/"
+vehicle_id: "<uuid from https://mysg.sgfleet.com/vehicles/<uuid>>"
+rego: "<registration plate, as on the mySG package card>"
+vehicle: "<year make model>"
+lease_start: "<YYYY-MM-DD, delivery date>"
+
+data_root: "<folder for receipts/ and ledger.csv, e.g. ~/Documents/Car/Reimbursements>"
+
+receipts_email: "<Gmail address that receives charging and car wash receipts>"
+receipts_mcp: "<MCP tool prefix for that account, e.g. mcp__google-workspace__>"
+
+bank_last_digits: "<last digits of the payout account shown on the mySG form>"
+auto_submit: false        # true: tick the declaration and submit when all checks pass
