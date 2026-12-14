@@ -1,0 +1,22 @@
+# Values for bd-onboard-researchers. Replace every <placeholder>, or run the
+# skill and it will ask for them on first use. Nothing here is a secret:
+# backend credentials stay in ~/.basedosdados/credentials.json (key "prod").
+
+# Who signs and sends the welcome emails.
+sender_name: "<full name shown in From>"
+sender_first_name: "<first name used to sign the email>"
+sender_email: "<address recipients see, e.g. name@basedosdados.org>"
+send_account: "<Google account the MCP server is signed in to>"
+send_mcp: "<MCP tool prefix for that account, e.g. mcp__google-workspace__>"
+# If send_account differs from sender_email, sender_email must be a verified
+# Gmail "Send mail as" alias of send_account.
+
+# Stripe (Data Basis "BD Pro" account). Both ids appear in dashboard URLs.
+stripe_account: "<acct_... id>"
+stripe_webhook_endpoint: "<we_... id of https://backend.basedosdados.org/payment/webhook/>"
+
+# Products and discount. Defaults are Data Basis's as of Dec 2026.
+product_org: "BD Empresas"            # BD Pro for organizations, 10 seats
+product_chatbot: "Chatbot BD"
+coupon: "Pesquisadores BD"            # 100% off forever; the dashboard form takes coupons, not promo codes
+
